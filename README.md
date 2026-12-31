@@ -84,10 +84,11 @@
 
 ---
 
-## 📄 Créditos y redes
+## 📄 Licencia, créditos y redes
 
-- Creado por **Nordi5ke ([N5K-dev](https://github.com/N5K-dev))** — 100% gratis para creadores y streamers.
-- Las mallas base 3D de **DualShock 4 (PS4)** y **DualSense (PS5)** están adaptadas de [larfingshnew/3d-controller-overlay](https://github.com/larfingshnew/3d-controller-overlay) bajo licencia **MIT** (Copyright © 2024 Larf).
+- **Licencia:** Publicado bajo **[GNU General Public License v3.0 (`GPL-3.0`)](LICENSE)** — 100% gratis y open-source para creadores y streamers.
+- Creado por **Nordi5ke ([N5K-dev](https://github.com/N5K-dev))**. Si quieres apoyar futuros proyectos gratuitos, puedes hacerlo de forma opcional en **[Ko-fi](https://ko-fi.com/nordi5ke)**.
+- Las mallas base 3D de **DualShock 4 (PS4)** y **DualSense (PS5)** están adaptadas de [larfingshnew/3d-controller-overlay](https://github.com/larfingshnew/3d-controller-overlay) bajo licencia **MIT** (Copyright © 2024 Larf, compatible con GPL-3.0).
 
 [![X / Twitter](https://img.shields.io/badge/X-@Nordi5ke-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Nordi5ke)
 [![Twitch](https://img.shields.io/badge/Twitch-Nordi5ke-9146FF?style=for-the-badge&logo=twitch&logoColor=white)](https://www.twitch.tv/nordi5ke)
